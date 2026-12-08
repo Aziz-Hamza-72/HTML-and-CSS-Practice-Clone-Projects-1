@@ -1,0 +1,549 @@
+:root {
+    --primary: #02b1f0;
+    --secondary: #7f7f7f;
+    --textColor: #333333;
+    --fontfam: arial, sans-serif;
+    --goldenColor: #faaf3a;
+    --fontpara: cambria, arial;
+}
+* {
+    font-family: var(--fontfam);
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* lets bismillah on navigation bar  */
+
+nav {
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: auto;
+    z-index: 2;
+    background: white;
+    border: none;
+    box-shadow: 0px 3px 15px #bbbbbb;
+    padding: 8px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo_link_icons {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+}
+
+nav .logo_link_icons .nav_logo, .aboutPortion .nav_logo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo_link_icons .nav_logo .nav_logo_img, .aboutPortion .nav_logo .nav_logo_img {
+    width: 40px;
+    height: auto;
+    position: relative;
+}
+
+.nav_logo_img img {
+    width: 100%;
+}
+
+.nav_logo .nav_logo_name {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-left: 15px;
+    font-style: italic;
+}
+
+
+
+/* icons social links  */
+.logo_link_icons .nav_link_icons, .lastFooter .nav_link_icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.nav_link_icons a{
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 12px;
+    color: var(--textColor);
+    transition: 0.1s ease-in;
+    padding: 5px;
+}
+
+.nav_link_icons a:hover {
+    color: var(--primary);
+}
+
+nav .nav_links {
+    position: relative;
+    right: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav_links ul{
+    position: relative;
+    list-style-type: none;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav_links ul li{
+    list-style: none;
+    margin: 0px 10px;
+}
+.nav_links ul li a{
+    text-decoration: none;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--textColor);
+    cursor: pointer;
+    padding: 5px;
+    transition: 0.1s ease-in;
+}
+
+.nav_links ul li a:hover {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.hamburger {
+    width: 20px;
+    height: 20px;
+    position: relative;
+    margin-right: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    transition: 0.2s ease-in;
+    cursor: pointer;
+}
+
+.hamburger .hambox{
+    width: 20px;
+    height: 4px;
+    position: relative;
+    background-color: var(--textColor);
+    border-radius: 1px;
+}
+
+.hamburger:hover .hambox{
+    background-color: var(--primary);
+}
+
+
+/* for home portion container  */
+.container1 {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    left: 0;
+    top: 0;
+    background-color: rgb(255, 222, 222);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container1 .cont_upper_half {
+    width: 100%;
+    height: 50%;
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+ .container1 .cont_lower_half {
+    width: 100%;
+    height: 50%;
+    position: relative;
+    left: 0;
+    top: 0;
+ }
+
+.container1 .cont_upper_half {
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.cont_upper_half .upper_half_content {
+    width: 70%;
+    height: auto;
+    position: relative;
+    padding: 20px;
+    margin-top: 45px;
+}
+
+.upper_half_content h1{
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--primary);
+    padding: 21px;
+    margin-top: 45px;
+}
+
+.upper_half_content p{
+    font-size: 14px;
+    font-family: var(--fontpara);
+    color: black;
+    padding: 20px;
+    margin-top: -60px;
+}
+
+.container1 .cont_lower_half {
+    background-color: var(--goldenColor);
+}
+
+/* for the heading blog thumbnail  */
+.container2 {
+    width: 100%;
+    height: 50vh;
+    position: relative;
+    left:0;
+    top: 0;
+    background-color: white;
+}
+
+.container2 .headBlogPortion {
+    width: 75%;
+    height: auto;
+    position: relative;
+    margin: auto;
+    top: -80px;
+    background: white;
+    border: none;
+    border-radius: 1px;
+    padding: 30px 20px;
+}
+
+.headBlogPortionWrap h2, .blogThumbContent h2 {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 30px;
+}
+
+ .dateAcc {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+}
+
+.dateAcc .dateWithIcon, .dateAcc .accountWithIcon {
+    font-size: 14px;
+    font-family: var(--fontfam);
+    padding: 5px;
+}
+
+.dateAcc div i, .dateAcc .accountWithIcon  {
+    color: var(--primary);
+}
+
+.headBlogPortionWrap p, .blogThumbContent p{
+    color: black;
+    font-family: var(--fontpara);
+}
+
+.headBlogPortionWrap a, .blogThumbContent a {
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    color:var(--primary);
+}
+
+/* for the thumbnails of the blog identifiers   */
+
+.container3 {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.container3 .container3Wrap {
+    width: 75%;
+    height: auto;
+    position: relative;
+    margin: auto;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.container3Wrap .blogThumb {
+    width: 350px;
+    height: 600px;
+    position: relative;
+}
+
+.container3Wrap .blogThumb .blogThumbImage {
+    width: 100%;
+    height: 30%;
+}
+
+.blogThumb .blogThumbContent {
+    width: 70%;
+    height: auto;
+    position: relative;
+    margin: auto;
+    background-color: white;
+    top: -40px;
+    padding: 10px 30px;
+}
+
+.blogThumbContent h2 {
+    font-size: 25px;
+}
+
+/* for the nav like pagination ribbon */
+
+.ribbon {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 0;
+    box-shadow: 0px -2px 15px #bbbbbb;
+}
+
+.ribbon a{
+    font-size: 16px;
+    color: var(--primary);
+    font-family: var(--fontfam);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.ribbon .paginations {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.ribbon .paginations button{
+    width: 30px;
+    height: 30px;
+    outline: none;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary);
+    cursor: pointer;
+    margin: 0 5px;
+    font-family: var(--fontfam);
+    background-color: transparent;
+    transition: 0.2s ease-in;
+    font-weight: 700;
+    
+}
+
+.ribbon .paginations button:hover , .ribbon .paginations .active {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* for the subscriber input buttons and flex */
+
+.sbcrbPortion {
+    width: 100%;
+    height: auto;
+    position: relative;
+    left: 0px;
+    top: 0px;
+    background-color: var(--primary);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.sbcrbPortion .sbcrbPortionWrap{
+    width: 70%;
+    height: auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.sbcrbPortionWrap h2{
+    font-size: 40px;
+    color: white;
+    font-family: var(--fontfam);
+}
+
+.sbcrbPortionWrap .inputAndBtn form{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.inputAndBtn form input {
+    font-size: 18px;
+}
+
+.inputAndBtn form input[type=email] {
+    width: 60%;
+    outline: none;
+    border: 2px solid white;
+    
+    color: black;
+    border-radius: 40px;
+    padding: 10px 20px;
+}
+
+.inputAndBtn form input[type=submit] {
+    outline: none;
+    border: 2px solid white;
+    
+    color: white;
+    font-family: var(--fontfam);
+    font-weight: 400;
+    border-radius: 40px;
+    margin-left: 5px;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-color: transparent;
+    transition: 0.2s ease-in;
+    
+}
+
+.inputAndBtn form input[type=submit]:hover {
+    background-color: white;
+    color: var(--primary);
+}
+
+
+/* for the footer portion  */
+
+footer {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    background-color: white;
+}
+
+footer .footerWrap {
+    width: 85%;
+    height: 100%;
+    position: relative;
+    margin: auto;
+}
+
+.footerWrap .aboutPortion {
+    width: 100%;
+    height: auto;
+    position: relative;
+    margin:auto;
+    padding: 80px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    border-bottom: 1px solid silver;
+}
+
+.aboutPortion .aboutblocks{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.aboutblocks .blockTitle, .aboutblocks .blockText {
+    font-family: var(--fontfam);
+    font-weight: bolder;
+}
+
+.aboutblocks .blockTitle {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #333333;
+}
+
+.aboutblocks .blockText {
+    font-size: 18px;
+    color: var(--primary);
+}
+
+.footerWrap .lastFooter {
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0px;
+}
+
+.lastFooter .footerText {
+    font-size: 18px;
+    font-family: var(--fontfam);
+    font-weight: 500;
+    color: #333333;
+}
+
+.footerText span{
+    color: var(--primary);
+}
+
+.lastFooter .nav_link_icons a{
+    font-size: 18px;
+    color: var(--primary);
+}

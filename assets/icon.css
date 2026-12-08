@@ -1,0 +1,118 @@
+.icon {
+    width: 20px;
+    height: 20px;
+    background-position: center;
+    background-size:cover ;
+    background-repeat: no-repeat;
+}
+
+
+.dashboard {
+    background-image: url("icons/Dashboard.png");
+}
+
+.clients {
+    background-image: url("icons/customers.png");
+}
+
+.lists {
+    background-image: url("icons/list.png");
+}
+
+.adminUser{
+    background-image: url("icons/adminAccount.png");
+}
+
+.setting {
+    background-image: url("icons/settingtype.png");
+}
+
+.repairList {
+    background-image: url("icons/RepairLogo.png");
+}
+
+.inquiries {
+    background-image: url("icons/inquiries.png");
+}
+
+.hambrger {
+    background-image: url("icons/ham.png");
+    
+}
+
+.menuDots {
+    background-image: url("icons/menu.png");
+}
+
+.accountico {
+    background-image: url("icons/account1.png");
+}
+.logoutico {
+    background-image: url("icons/logout.png");
+}
+
+.trashico {
+    background-image: url("icons/trash.png");
+}
+.editico {
+    background-image: url("icons/edit.png");
+}
+.stockico {
+    background-image: url("icons/stock.png");
+}
+
+.addico {
+    background-image: url("icons/add.png");
+}
+
+.closeico {
+    background-image: url("icons/close-white.png");
+}
+
+.uplico {
+    background-image: url("icons/uplimg.png");
+}
+.banico {
+    background-image: url("icons/banico.png");
+}
+
+.viewico {
+    background-image: url("icons/viewico.png");
+}
+
+.repInfoico {
+    background-image: url("icons/repairlogo2.png");
+}
+.repInfoicob {
+    background-image: url("icons/repInfoicob.png");
+}
+.menu {
+    background-image: url("icons/menu.png");
+}
+.shutico {
+    background-image: url("icons/shutico.png");
+}
+
+.priceico {
+    background-image: url("icons/priceico.png");
+}
+
+.priceico2 {
+    background-image: url("icons/priceico2.png");
+}
+.priceico3 {
+    background-image: url("icons/priceico3.png");
+}
+
+.adrsico {
+    background-image: url("icons/adrslogo.png");
+}
+.emailico {
+    background-image: url("icons/emailogo.png");
+}
+.callico {
+    background-image: url("icons/calogo.png");
+}
+.socico {
+    background-image: url("icons/sociologo.png");
+}

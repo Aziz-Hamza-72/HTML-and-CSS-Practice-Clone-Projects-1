@@ -1,0 +1,12 @@
+-- For the nav of the page
+    logo, logoname, links(twitter, google, linkedin, wifi), nav buttons (Home, Services, about, blog, contact), then search button
+-- for the container of the reception of page like home page portion
+    A h1 tag with paragraph with half heigth upper of the container
+    half height down with golder color 
+-- for the container of header blog tag that have box some uped on golden rgion of the upper container 
+    The blog tag contain title then address and account names with icons and then paragraph and a button or link to read more...
+-- for the containers or blog thumbnails about to six like containing image addition to same like previous master blog thumbnail.
+-- then a nav like ribbon contain link of previous and next with middled pagination
+-- then primary coloured email subscriber portion
+    Text heading 
+    Input text and subscribe button
